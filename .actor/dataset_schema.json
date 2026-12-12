@@ -1,0 +1,225 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "provider": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "gpu_model": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "tier": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "price_per_gpu_hour_min": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "price_per_gpu_hour_median": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "price_per_gpu_hour_max": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "offers_available": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "gpu_memory_gb": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "cheapest_provider": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "scraped_at": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "regions": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "currency": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "source_url": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "avg_host_reliability": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "provider_gpu_name": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "cheapest_on_demand": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      },
+      "providers_compared": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "array",
+          "null"
+        ]
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "provider",
+          "gpu_model",
+          "tier",
+          "price_per_gpu_hour_min",
+          "price_per_gpu_hour_median",
+          "price_per_gpu_hour_max",
+          "offers_available",
+          "gpu_memory_gb",
+          "cheapest_provider",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "provider": {
+            "label": "Provider",
+            "format": "text"
+          },
+          "gpu_model": {
+            "label": "Gpu Model",
+            "format": "text"
+          },
+          "tier": {
+            "label": "Tier",
+            "format": "text"
+          },
+          "price_per_gpu_hour_min": {
+            "label": "Price Per Gpu Hour Min",
+            "format": "text"
+          },
+          "price_per_gpu_hour_median": {
+            "label": "Price Per Gpu Hour Median",
+            "format": "text"
+          },
+          "price_per_gpu_hour_max": {
+            "label": "Price Per Gpu Hour Max",
+            "format": "text"
+          },
+          "offers_available": {
+            "label": "Offers Available",
+            "format": "text"
+          },
+          "gpu_memory_gb": {
+            "label": "Gpu Memory Gb",
+            "format": "text"
+          },
+          "cheapest_provider": {
+            "label": "Cheapest Provider",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}
